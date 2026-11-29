@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.3",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.3/main_1.4.3.exe",
-    "sha256":  "9ba8528bb72ef487a2693ac78715cdd4ad34b06ad4c449ac01ce8e147e09fe0a",
-    "size":  15411712,
+    "version":  "1.4.4",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.4/main_1.4.4.exe",
+    "sha256":  "1a036331d5ca7b62c6c6c7fff750de097bcbb6166d953bad5e7b6c898031d663",
+    "size":  16278528,
     "mandatory":  false,
-    "notes":  "auto-update + loader admin"
+    "notes":  "Stream proof toggle"
 }
