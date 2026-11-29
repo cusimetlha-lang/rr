@@ -1,0 +1,8 @@
+{
+    "version":  "1.4.3",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.3/main_1.4.3.exe",
+    "sha256":  "9ba8528bb72ef487a2693ac78715cdd4ad34b06ad4c449ac01ce8e147e09fe0a",
+    "size":  15411712,
+    "mandatory":  false,
+    "notes":  "auto-update + loader admin"
+}

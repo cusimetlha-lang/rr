@@ -1,0 +1,6 @@
+# Le binaire ne va JAMAIS dans l'historique git :
+# il est joint a chaque Release (main_<version>.exe).
+*.exe
+*.zip
+*.log
+*.bak
