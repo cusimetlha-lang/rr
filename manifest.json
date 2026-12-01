@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.5",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.5/main_1.4.5.exe",
-    "sha256":  "c74758b3bb1ea8a58eb65ccbee866780d01d26d8791ff14a5d514cec8bea0daf",
-    "size":  16290304,
+    "version":  "1.4.6",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.6/main_1.4.6.exe",
+    "sha256":  "445cadbd311e8420b74baaf7d8b41750403c9666c42fdd8a06f2fec005ab786c",
+    "size":  16291328,
     "mandatory":  false,
-    "notes":  "ESP freeze fix, skeleton latency fix, Nearest HUD item icons"
+    "notes":  "ESP crash fix, refreshed offsets for the new game build, inventory stack size fix"
 }
