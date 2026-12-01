@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.9",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.9/main_1.4.9.exe",
-    "sha256":  "be39e6832fb30aa780a8e5e9db15cbb2034db87b84dc00f4082f19f5788153b8",
-    "size":  16293888,
+    "version":  "1.5.0",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.0/main_1.5.0.exe",
+    "sha256":  "8d9fc4e7246c3823ee50b4ebe09315530d7f715deaa96be4c3ce97f6f6d68d1d",
+    "size":  16304640,
     "mandatory":  false,
-    "notes":  "ESP now works if the cheat is started before the game or in the lobby/menu: the BattleModel/Updater TypeInfo cells are re-read every second and only trusted once they hold a real heap pointer (in the lobby they contained a handle like 0x2001ABBF, which was cached forever and blocked Battle discovery until relaunch in a match). The Battle class is now adopted from Battle+0 instead of dropping the instance. The launcher also waits for the game with no timeout and re-scans the process id, so starting the cheat before ROB RUN is launched works."
+    "notes":  "ESP: apparition plus rapide des joueurs qui se connectent (retry 2x plus court), scan demarre pres de la camera, moins de lectures en lobby."
 }
