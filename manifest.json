@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.7",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.7/main_1.4.7.exe",
-    "sha256":  "ed1e02b0ed903c99125dbe4f7f843a574e3f1bcc944d68c4f73f22c93f9e5cf4",
-    "size":  16292352,
+    "version":  "1.4.8",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.8/main_1.4.8.exe",
+    "sha256":  "bfe895c4430651b7f2fd98509e842ec3067a01c1614354cd188991b19bcc9407",
+    "size":  16293888,
     "mandatory":  false,
-    "notes":  "Fix ESP freeze/crash: aim-bone SEH guard, no dead-end when klass=0, auto-recover Battle class and driver channel, crash log now includes module base+RVA"
+    "notes":  "Fix ESP dead after game update: Boehm GC heap-section RVAs moved, so no heap scan ran (battle=0, sr=-1). Resolver now falls back to enumerating committed private memory to find Battle via the live camera. Keeps aim-bone SEH guard and driver auto-recovery."
 }
