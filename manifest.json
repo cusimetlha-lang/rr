@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.6",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.6/main_1.4.6.exe",
-    "sha256":  "445cadbd311e8420b74baaf7d8b41750403c9666c42fdd8a06f2fec005ab786c",
-    "size":  16291328,
+    "version":  "1.4.7",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.4.7/main_1.4.7.exe",
+    "sha256":  "ed1e02b0ed903c99125dbe4f7f843a574e3f1bcc944d68c4f73f22c93f9e5cf4",
+    "size":  16292352,
     "mandatory":  false,
-    "notes":  "ESP crash fix, refreshed offsets for the new game build, inventory stack size fix"
+    "notes":  "Fix ESP freeze/crash: aim-bone SEH guard, no dead-end when klass=0, auto-recover Battle class and driver channel, crash log now includes module base+RVA"
 }
