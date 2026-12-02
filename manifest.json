@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.0",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.0/main_1.5.0.exe",
-    "sha256":  "8d9fc4e7246c3823ee50b4ebe09315530d7f715deaa96be4c3ce97f6f6d68d1d",
+    "version":  "1.5.1",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.1/main_1.5.1.exe",
+    "sha256":  "4658a70233ac3feacf1fae40022015f3bd5a31d350d7a842fc9f5dd55a05bddf",
     "size":  16304640,
     "mandatory":  false,
-    "notes":  "ESP: apparition plus rapide des joueurs qui se connectent (retry 2x plus court), scan demarre pres de la camera, moins de lectures en lobby."
+    "notes":  "Mise a jour des offsets TypeInfo pour le build TDS 0x6B104BA5 (02/12)."
 }
