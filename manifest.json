@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.1",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.1/main_1.5.1.exe",
-    "sha256":  "4658a70233ac3feacf1fae40022015f3bd5a31d350d7a842fc9f5dd55a05bddf",
+    "version":  "1.5.2",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.2/main_1.5.2.exe",
+    "sha256":  "1862dc02784744f6ef488ec5ac8a81fc501ab3741e13e8e26637edbc9b37e9b4",
     "size":  16304640,
     "mandatory":  false,
-    "notes":  "Mise a jour des offsets TypeInfo pour le build TDS 0x6B104BA5 (02/12)."
+    "notes":  "Build TDS 0x6B104BA5 : TypeInfo + RVAs recoil/aim (SDK 27093471)."
 }
