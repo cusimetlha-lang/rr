@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.2",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.2/main_1.5.2.exe",
-    "sha256":  "1862dc02784744f6ef488ec5ac8a81fc501ab3741e13e8e26637edbc9b37e9b4",
-    "size":  16304640,
+    "version":  "1.5.3",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.3/main_1.5.3.exe",
+    "sha256":  "ad4f8edc1859b73b079e8a102f6b65a246f96cd0ccb5676ce6348a496e20b710",
+    "size":  16305152,
     "mandatory":  false,
-    "notes":  "Build TDS 0x6B104BA5 : TypeInfo + RVAs recoil/aim (SDK 27093471)."
+    "notes":  "Diagnostic build: log GameAssembly TimeDateStamp (tds) et cellule CinemachineCore pour verifier la correspondance des offsets."
 }
