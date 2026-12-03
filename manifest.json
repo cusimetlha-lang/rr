@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.3",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.3/main_1.5.3.exe",
-    "sha256":  "ad4f8edc1859b73b079e8a102f6b65a246f96cd0ccb5676ce6348a496e20b710",
+    "version":  "1.5.4",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.4/main_1.5.4.exe",
+    "sha256":  "08df05f2d71379d976822b772485bdeb283a2dc454fc3bee71bf8424559c5465",
     "size":  16305152,
     "mandatory":  false,
-    "notes":  "Diagnostic build: log GameAssembly TimeDateStamp (tds) et cellule CinemachineCore pour verifier la correspondance des offsets."
+    "notes":  "Offsets du build 27096853 (03/12) + repli automatique sur la carte memoire si les sections GC sont perimees. ESP fiabilise."
 }
