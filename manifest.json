@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.5",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.5/main_1.5.5.exe",
-    "sha256":  "5e63cf2b86b41d28f5534db956ddf22d45c32478596b0ddef3e176080841500f",
-    "size":  16305152,
+    "version":  "1.5.6",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.6/main_1.5.6.exe",
+    "sha256":  "a459bbd9f816bea5d5b525b6d91b998e392b6314b442f3d5ae00e5c19ead67df",
+    "size":  16311808,
     "mandatory":  false,
-    "notes":  "Offsets game 0.7.2 (build 27148287, 04/12). TypeInfo, sections GC et RVAs natifs rafraichis; field offsets inchanges. ESP et aim recalibres sur le nouveau build."
+    "notes":  "Correction de l\u0027erreur CreateProcess(kdmapper.exe): vrai code Windows affiche, 4 tentatives avec re-extraction, messages clairs pour antivirus / Smart App Control / droits admin."
 }
