@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.4",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.4/main_1.5.4.exe",
-    "sha256":  "08df05f2d71379d976822b772485bdeb283a2dc454fc3bee71bf8424559c5465",
+    "version":  "1.5.5",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.5/main_1.5.5.exe",
+    "sha256":  "5e63cf2b86b41d28f5534db956ddf22d45c32478596b0ddef3e176080841500f",
     "size":  16305152,
     "mandatory":  false,
-    "notes":  "Offsets du build 27096853 (03/12) + repli automatique sur la carte memoire si les sections GC sont perimees. ESP fiabilise."
+    "notes":  "Offsets game 0.7.2 (build 27148287, 04/12). TypeInfo, sections GC et RVAs natifs rafraichis; field offsets inchanges. ESP et aim recalibres sur le nouveau build."
 }
