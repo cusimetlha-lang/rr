@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.8",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.8/main_1.5.8.exe",
-    "sha256":  "35cdd26d77a172978de3acb114293bb7361c2e10d9b807aba0a52e3918357386",
-    "size":  16688640,
+    "version":  "1.5.9",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.9/main_1.5.9.exe",
+    "sha256":  "7b4c179f7413f1d3cfa5b05a0af91a4bdf82abc1fc79628472f5100b14939209",
+    "size":  16690688,
     "mandatory":  false,
-    "notes":  "Fond de l\u0027ecran de connexion (cle + Launch) assombri."
+    "notes":  "Message clair pour 0xC0000428 (signature/hash du pilote refuse) et 0xC0000603, avec consignes Memory Integrity / Vulnerable Driver Blocklist."
 }
