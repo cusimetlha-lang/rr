@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.6",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.6/main_1.5.6.exe",
-    "sha256":  "a459bbd9f816bea5d5b525b6d91b998e392b6314b442f3d5ae00e5c19ead67df",
-    "size":  16311808,
+    "version":  "1.5.7",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.7/main_1.5.7.exe",
+    "sha256":  "d8d86f6727028a1ed340f73067ddc6e0e3ec46f37720bfeac0a2a70b86633573",
+    "size":  16688640,
     "mandatory":  false,
-    "notes":  "Correction de l\u0027erreur CreateProcess(kdmapper.exe): vrai code Windows affiche, 4 tentatives avec re-extraction, messages clairs pour antivirus / Smart App Control / droits admin."
+    "notes":  "Mise a jour des offsets pour le build 27263209 (jeu 0.7.2): TypeInfo, methodes natives, GC et patches de visibilite/aim recalibres."
 }
