@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.7",
-    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.7/main_1.5.7.exe",
-    "sha256":  "d8d86f6727028a1ed340f73067ddc6e0e3ec46f37720bfeac0a2a70b86633573",
+    "version":  "1.5.8",
+    "url":  "https://github.com/cusimetlha-lang/rr/releases/download/v1.5.8/main_1.5.8.exe",
+    "sha256":  "35cdd26d77a172978de3acb114293bb7361c2e10d9b807aba0a52e3918357386",
     "size":  16688640,
     "mandatory":  false,
-    "notes":  "Mise a jour des offsets pour le build 27263209 (jeu 0.7.2): TypeInfo, methodes natives, GC et patches de visibilite/aim recalibres."
+    "notes":  "Fond de l\u0027ecran de connexion (cle + Launch) assombri."
 }
